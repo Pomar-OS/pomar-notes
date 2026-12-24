@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Notas
+GenericName=Bloco de Notas
+Comment=Anote ideias, listas, checklists e tabelas
+Exec=macbook-notas %F
+Icon=macbook-notas
+Categories=Office;Utility;TextTools;
+Keywords=notas;anotações;anotacoes;bloco;checklist;notes;
+StartupWMClass=macbook-notas
+StartupNotify=true
+Actions=nota-rapida;
+
+[Desktop Action nota-rapida]
+Name=Nova Nota Rápida
+Exec=macbook-notas --nota-rapida

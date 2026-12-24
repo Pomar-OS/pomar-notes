@@ -1,0 +1,4 @@
+{"acoes": [
+ {"id": "nota-rapida", "nome": "Nota Rápida", "en": "Quick Note",
+  "comando": ["macbook-notas", "--nota-rapida"], "requer": "macbook-notas", "depois": "launchpad"}
+]}
