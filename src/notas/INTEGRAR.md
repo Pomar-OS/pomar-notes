@@ -25,10 +25,10 @@ Sem pacote novo (`python3-pyqt5`, com QtPrintSupport, já está).
 **Nota Rápida (canto ativo)**: o agente dos cantos ativos pode chamar `macbook-notas --nota-rapida` (no macOS o
 canto inferior direito vem com Nota Rápida). Se já houver um Notas aberto, a janela abre no mesmo processo.
 
-## 2. Dock e Colheita (não editei)
+## 2. Dock e Apps (não editei)
 
 Ver `lembretes/INTEGRAR.md`, seção 3: na Dock padrão, `macbook-lembretes macbook-notas` logo depois de
-`macbook-fotos`, como no macOS; na Colheita, `'macbook-notas.desktop'` em `PRIMEIRA` perto de Fotos.
+`macbook-fotos`, como no macOS; nos Apps, `'macbook-notas.desktop'` em `PRIMEIRA` perto de Fotos.
 
 ## 3. Testes (85-testes.sh)
 
