@@ -3,12 +3,12 @@
   <defs>
     <linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd84a"/><stop offset="1" stop-color="#f5b800"/></linearGradient>
     <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f0f0f2"/></linearGradient>
-    <clipPath id="c"><rect x="10" y="10" width="108" height="108" rx="26"/></clipPath>
     <filter id="s" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-opacity="0.25"/></filter>
   </defs>
   <rect x="10" y="10" width="108" height="108" rx="26" fill="url(#f)" filter="url(#s)"/>
-  <g clip-path="url(#c)">
-    <rect x="10" y="10" width="108" height="30" fill="url(#a)"/>
+  <g>
+    <!-- faixa com os cantos de cima arredondados como o bloco (sem recorte: o QtSvg ignora recortes) -->
+    <path d="M10 40 V36 A26 26 0 0 1 36 10 H92 A26 26 0 0 1 118 36 V40 Z" fill="url(#a)"/>
     <line x1="10" y1="40" x2="118" y2="40" stroke="#d9a400" stroke-width="1.5"/>
     <g stroke="#d6d6db" stroke-width="2.2"><line x1="10" y1="58" x2="118" y2="58"/><line x1="10" y1="76" x2="118" y2="76"/><line x1="10" y1="94" x2="118" y2="94"/></g>
   </g>
